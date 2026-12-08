@@ -6,7 +6,7 @@
 ---
 
 ## About me
-- 🚀 Currently working on: **ReadSage**
+- 🚀 Currently working on: **DitDot**
 - 🤖 Interested in: Discord bots, APIs, automation, mobile apps, developer tools
 - 🧰 Using: Node.js / TypeScript / Git / Linux / Python / Adobe Tools
 - 📌 Goal: cleaner code, better docs, consistent progress
